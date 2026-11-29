@@ -399,6 +399,15 @@ body:focus-within .mobile-sticky-cta {
 .tarifs .pricing-disclaimer, .tarifs h3, .tarifs p, .tarifs li, .tarifs li strong {
   color: #FFFFFF !important;
 }
+/* Forcer le texte lisible dans toute la section Tarifs (sauf dans les cartes blanches) */
+.tarifs > div p,
+.tarifs > div li,
+.tarifs > div div,
+.tarifs > div span,
+.tarifs h3,
+.tarifs strong {
+  color: #FFFFFF !important;
+}
 
 /* Éviter le décalage de mise en page (CLS) au chargement de Montserrat */
 body, p, h1, h2, h3 {
