@@ -477,11 +477,16 @@ span[style*="#25D366"] {
   color: #FFFFFF !important;
   font-weight: 600 !important;
 }
-/* Stabiliser la hauteur sur PC pour éliminer le CLS (0.152 -> 0) */
-/* Éliminer le micro-décalage (CLS) des paragraphes Hero sur PC */
-@media (min-width: 900px) {
-  .hero-pitch {
-    min-height: 78px;
-  }
+/* Calibrer la police de secours sur Montserrat pour 0 décalage (CLS = 0) */
+@font-face {
+  font-family: 'Montserrat Fallback';
+  src: local('Arial'), local('Segoe UI');
+  size-adjust: 113%;
+  ascent-override: 96%;
+  descent-override: 25%;
 }
+body, p, h1, h2, h3 {
+  font-family: 'Montserrat', 'Montserrat Fallback', sans-serif !important;
+}
+
 
