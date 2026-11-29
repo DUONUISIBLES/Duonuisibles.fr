@@ -408,3 +408,37 @@ body, p, h1, h2, h3 {
   aspect-ratio: 200 / 72;
   height: auto;
 }
+/* =========================================================
+   CORRECTIF FINAL CONTRASTE 100/100 (ZONES, SERVICES, CONTACT)
+   ========================================================= */
+
+/* 1. Liens et badges sur cartes blanches (Zones, Services, Ressources, Blog) */
+.zone-card span[style*="--gold"],
+.zone-card span[style*="--green"],
+.zone-intervention a[style*="--green"],
+.services a[style*="--gold"],
+#ressources a[style*="--green"],
+#blog a[style*="--green"],
+#ressources div[style*="TARIFS PAR PRESTATION"] {
+  color: #14361D !important;
+  font-weight: 700 !important;
+}
+
+/* 2. Encadré "Ouvrir WhatsApp" sur fond vert très pâle */
+span[style*="#25D366"] {
+  color: #0F291E !important;
+  font-weight: 800 !important;
+}
+
+/* 3. Liens dans la section Contact (sur fond vert foncé -> blanc souligné) */
+.contact-card a {
+  color: #FFFFFF !important;
+  text-decoration: underline !important;
+  font-weight: 700 !important;
+}
+
+/* 4. Bouton Facebook */
+.fb-nav-btn {
+  background-color: #1558B0 !important;
+  color: #FFFFFF !important;
+}
