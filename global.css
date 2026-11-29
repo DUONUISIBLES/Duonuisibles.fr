@@ -296,7 +296,7 @@ nav svg, .mobile-menu svg, footer svg {
 @media(max-width:740px){.contact-grid{grid-template-columns:1fr;}.contact-form{order:-1;}}
 .contact-info{display:flex;flex-direction:column;gap:12px;}
 .contact-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:var(--r-md);padding:16px 20px;}
-.contact-card h4{font-size:14px;font-weight:700;color:#FFFFFF !important;margin-bottom:6px;}
+.contact-card h3{font-size:14px;font-weight:700;color:#FFFFFF !important;margin-bottom:6px;}
 .contact-card p{font-size:13.5px;color:rgba(255,255,255,.9) !important;}
 .contact-card a{color:var(--gold-bright) !important;font-weight:700;}
 .contact-form{background:#FFFFFF;border-radius:var(--r-lg);padding:26px;}
