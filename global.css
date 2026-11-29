@@ -500,4 +500,8 @@ body, p, h1, h2, h3 {
   .float-btns { display: none !important; }
 }
 
+/* Encadrés .tarif-note sur les pages Tarifs (fond vert pâle -> texte vert forêt) */
+.tarif-note, .tarif-note strong {
+  color: #14361D !important;
+}
 
