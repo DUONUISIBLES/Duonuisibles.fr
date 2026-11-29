@@ -22,11 +22,11 @@
 - [Plan complet du site et toutes les communes](https://duonuisibles.fr): Liste exhaustive des services et villes couvertes en Haute-Garonne (31).
 
 ## Pages Locales Spécialisées (Dératisation & Frelons par commune)
-- **Secteur 31140 (Aucamville / Fonbeauzard) :** [Dératisation 31140](https://duonuisibles.fr) · [Frelons Aucamville](https://duonuisibles.fr) · [Frelons Fonbeauzard](https://duonuisibles.fr)
-- **Toulouse & Agglomération :** [Dératisation Toulouse](https://duonuisibles.fr) · [Frelons Asiatiques Toulouse](https://duonuisibles.fr) · [Guêpes Toulouse](https://duonuisibles.fr)
-- **Castelginest & Saint-Alban :** [Dératisation Castelginest](https://duonuisibles.fr) · [Frelons Castelginest](https://duonuisibles.fr) · [Urgence Saint-Alban](https://duonuisibles.fr)
+- **Secteur 31140 (Aucamville / Fonbeauzard) :** [Dératisation 31140](https://duonuisibles.fr-31140) · [Frelons Aucamville](https://duonuisibles.fr) · [Frelons Fonbeauzard](https://duonuisibles.fr)
+- **Toulouse & Agglomération :** [Dératisation Toulouse](https://duonuisibles.fr-toulouse) · [Frelons Asiatiques Toulouse](https://duonuisibles.fr) · [Guêpes Toulouse](https://duonuisibles.fr)
+- **Castelginest & Saint-Alban :** [Dératisation Castelginest](https://duonuisibles.fr-castelginest) · [Frelons Castelginest](https://duonuisibles.fr) · [Urgence Saint-Alban](https://duonuisibles.fr)
 - **Fenouillet, Saint-Jory & Launaguet :** [Frelons Fenouillet](https://duonuisibles.fr) · [Frelons Saint-Jory](https://duonuisibles.fr) · [Frelons Launaguet](https://duonuisibles.fr)
-- **Bruguières, Pechbonnieu, Balma, Blagnac & L'Union :** [Dératisation Bruguières](https://duonuisibles.fr) · [Frelons Pechbonnieu](https://duonuisibles.fr) · [Dératisation Balma](https://duonuisibles.fr) · [Dératisation Blagnac](https://duonuisibles.fr) · [Dératisation L'Union](https://duonuisibles.fr)
+- **Bruguières, Pechbonnieu, Balma, Blagnac & L'Union :** [Dératisation Bruguières](https://duonuisibles.fr-bruguieres) · [Frelons Pechbonnieu](https://duonuisibles.fr) · [Dératisation Balma](https://duonuisibles.fr-balma) · [Dératisation Blagnac](https://duonuisibles.fr-blagnac) · [Dératisation L'Union](https://duonuisibles.fr-l-union)
 
 ## Zone d'intervention
 - **Zone Éclair (< 2h) — Nord Toulousain (31140 · 31150) :** [Aucamville](https://duonuisibles.fr), [Castelginest](https://duonuisibles.fr), [Fenouillet](https://duonuisibles.fr), [Saint-Alban](https://duonuisibles.fr), [Launaguet](https://duonuisibles.fr), [Fonbeauzard](https://duonuisibles.fr), [Bruguières](https://duonuisibles.fr), [Gratentour](https://duonuisibles.fr), [Lespinasse](https://duonuisibles.fr), [Montberon](https://duonuisibles.fr), [Pechbonnieu](https://duonuisibles.fr), [Saint-Jory](https://duonuisibles.fr), [Gagnac-sur-Garonne](https://duonuisibles.fr), [Saint-Loup-Cammas](https://duonuisibles.fr).
