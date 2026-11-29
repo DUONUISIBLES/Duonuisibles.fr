@@ -296,7 +296,7 @@
 
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
 
-<link rel="preload" href="global.css" as="style"><link rel="stylesheet" href="global.css">
+<link rel="preload" href="global.css" as="style"><link rel="preload" href="global.css" as="style"><link rel="stylesheet" href="global.css">
 
 <link rel="preload" as="image" href="logo-hero-jaune.webp" fetchpriority="high">
 </head>
@@ -522,7 +522,7 @@
     var count=maxIdx()+1;
     for(var i=0;i<count;i++){
       var d=document.createElement('button');
-      d.style.cssText='width:7px;height:7px;border-radius:50%;border:none;cursor:pointer;padding:0;background:'+(i===current?'#E8C547':'rgba(0,0,0,.2)')+';';
+      d.style.cssText='width:24px;height:24px;border-radius:50%;border:none;cursor:pointer;padding:8px;background-clip:content-box;background:'+(i===current?'#E8C547':'rgba(0,0,0,.2)')+';';
       d.setAttribute('aria-label','Avis '+(i+1));
       (function(idx){d.addEventListener('click',function(){goTo(idx);});})(i);
       dotsWrap.appendChild(d);
