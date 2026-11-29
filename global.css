@@ -463,3 +463,8 @@ span[style*="#25D366"] {
 #ressources div[style*="letter-spacing"] {
   color: #14361D !important;
 }
+/* Texte de réassurance dans la bannière Hero (vert sur vert -> blanc lisible) */
+.hero-trust, .hero-reassurance, .hero-content > p:last-of-type {
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+}
