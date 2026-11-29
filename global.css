@@ -234,14 +234,16 @@ nav svg, .mobile-menu svg, footer svg {
 /* ═══════════════════════════════════
  SECTIONS & CARDS COMMUNES
 ═══════════════════════════════════ */
-.about{background:var(--forest-mid);padding:72px 32px;}
-.about .section-title{color:#FFFFFF !important;}
-.about .section-desc{color:rgba(255,255,255,.9) !important;}
-.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:32px;}
-.about-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-top:2px solid var(--gold-bright);border-radius:var(--r-md);padding:22px 20px;}
+.about{background:var(--green-xpale);padding:72px 32px;}
+.about .section-title{color:#1A4324 !important;}
+.about .section-desc{color:#374739 !important;}
+.about .section-eyebrow{color:var(--forest) !important;}
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:32px;}
+.about-card{background:var(--white);border:1px solid var(--gray-2);border-top:3px solid var(--gold);border-radius:var(--r-md);padding:22px 20px;box-shadow:var(--sh-sm);}
 .about-card-icon{font-size:26px;margin-bottom:12px;}
-.about-card h3{font-size:15px;font-weight:700;color:#FFFFFF !important;margin-bottom:7px;}
-.about-card p{font-size:13.5px;color:rgba(255,255,255,.9) !important;line-height:1.7;}
+.about-card h3{font-size:15px;font-weight:700;color:#235E32 !important;margin-bottom:7px;}
+.about-card p{font-size:13.5px;color:#374739 !important;line-height:1.7;}
+
 .services, .why, .garanties, .blog, .mentions{background:var(--cream);padding:72px 32px;}
 .zone, .faq{background:var(--gray-1);padding:72px 32px;}
 .testimonials{background:var(--white);padding:72px 32px;}
