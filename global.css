@@ -478,8 +478,10 @@ span[style*="#25D366"] {
   font-weight: 600 !important;
 }
 /* Stabiliser la hauteur sur PC pour éliminer le CLS (0.152 -> 0) */
+/* Éliminer le micro-décalage (CLS) des paragraphes Hero sur PC */
 @media (min-width: 900px) {
-  .hero-content {
-    min-height: 540px;
+  .hero-pitch {
+    min-height: 78px;
   }
 }
+
