@@ -395,19 +395,25 @@ body:focus-within .mobile-sticky-cta {
   border: 1px solid rgba(255,255,255,0.3) !important;
 }
 
-/* Contraste des textes et listes de la section Tarifs */
-.tarifs .pricing-disclaimer, .tarifs h3, .tarifs p, .tarifs li, .tarifs li strong {
+/* Texte blanc uniquement dans la section Tarifs à fond vert foncé */
+.tarifs:not([style*="background:#F"]) > div > div:last-child p,
+.tarifs:not([style*="background:#F"]) > div > div:last-child li,
+.tarifs:not([style*="background:#F"]) > div > div:last-child strong,
+.tarifs:not([style*="background:#F"]) h3,
+.tarifs .pricing-disclaimer {
   color: #FFFFFF !important;
 }
-/* Forcer le texte lisible dans toute la section Tarifs (sauf dans les cartes blanches) */
-.tarifs > div p,
-.tarifs > div li,
-.tarifs > div div,
-.tarifs > div span,
-.tarifs h3,
-.tarifs strong {
-  color: #FFFFFF !important;
+
+/* Encadrés vert pâle sur les pages Tarifs (texte vert forêt bien lisible) */
+div[style*="background:#E8F5E9"],
+div[style*="background:#F1FAF2"],
+div[style*="background:var(--green-pale)"],
+div[style*="background:var(--green-xpale)"],
+div[style*="background:#E8F5E9"] strong,
+div[style*="background:var(--green-pale)"] strong {
+  color: #14361D !important;
 }
+
 
 /* Éviter le décalage de mise en page (CLS) au chargement de Montserrat */
 body, p, h1, h2, h3 {
