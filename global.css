@@ -389,9 +389,13 @@ body:focus-within .mobile-sticky-cta {
 }
 /* Bouton WhatsApp dans la bannière Hero */
 .hero a[href*="wa.me"], .hero a[href*="whatsapp"] {
-  background-color: #128C7E !important;
+  background-color: #0E7367 !important;
   color: #FFFFFF !important;
   font-weight: 700 !important;
   border: 1px solid rgba(255,255,255,0.3) !important;
+}
+/* Contraste des sous-titres de la section Tarifs */
+.tarifs .pricing-disclaimer, .tarifs h3, .tarifs p {
+  color: #FFFFFF !important;
 }
 
