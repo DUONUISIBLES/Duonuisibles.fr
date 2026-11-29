@@ -442,3 +442,24 @@ span[style*="#25D366"] {
   background-color: #1558B0 !important;
   color: #FFFFFF !important;
 }
+/* =========================================================
+   DERNIERS MICRO-CONTRASTES (100/100 ACCESSIBILITÉ)
+   ========================================================= */
+
+/* 1. Badge "Disponible 7j/7" sur fond vert foncé */
+.avail-badge {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+}
+
+/* 2. Lien "voir notre zone d'intervention par délai →" sur fond clair */
+.services a[href*="zone"] {
+  color: #14361D !important;
+  text-decoration: underline !important;
+}
+
+/* 3. Titres de catégories dans Nos ressources ("TARIFS PAR PRESTATION", etc.) */
+#ressources div[style*="text-transform:uppercase"],
+#ressources div[style*="letter-spacing"] {
+  color: #14361D !important;
+}
