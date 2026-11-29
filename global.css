@@ -5,9 +5,9 @@
 
 
 :root {
- --forest: #3A7D44;
- --forest-mid: #4A8B55;
- --green: #56B870;
+ --forest: #235E32;
+ --forest-mid: #2D6E3E;
+ --green: #388E4C;
  --green-light: #6DC97E;
  --green-pale: #E8F5E9;
  --green-xpale: #F1FAF2;
@@ -20,11 +20,12 @@
  --white: #FFFFFF;
  --gray-1: #F0F4F0;
  --gray-2: #E1E6E0;
- --gray-3: #6B7B6D;
- --text: #1A4324;
- --text-mid: #465048;
- --text-light: #4A5B4C;
+ --gray-3: #4B5B4D;
+ --text: #14361D;
+ --text-mid: #374739;
+ --text-light: #3F5242;
  --blue-cert: #0052A3;
+
 
  --r-xs: 3px;
  --r-sm: 6px;
@@ -56,9 +57,13 @@ strong{font-weight:700 !important;}
 .section-eyebrow{
  display:inline-flex;align-items:center;gap:8px;
  font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;
- letter-spacing:3px;text-transform:uppercase;color:var(--gold);
+ letter-spacing:3px;text-transform:uppercase;color:var(--forest);
  margin-bottom:14px;
 }
+.tarifs .section-eyebrow, .contact .section-eyebrow, .nuisibles .section-eyebrow, .about .section-eyebrow{
+ color:var(--gold-bright);
+}
+
 .section-eyebrow::before{content:'';width:22px;height:2px;background:currentColor;flex-shrink:0;}
 
 .section-title{
@@ -149,13 +154,15 @@ nav svg, .mobile-menu svg, footer svg {
 /* ═══════════════════════════════════
  HERO
 ═══════════════════════════════════ */
+
 .hero{
  min-height:85vh;
- background:linear-gradient(148deg, #3A7D44 0%, #4A8B55 55%, #3A7D44 100%);
+ background:linear-gradient(148deg, #1E522B 0%, #2D6E3E 55%, #1E522B 100%);
  padding:96px 32px 64px;
  position:relative;overflow:hidden;
  display:flex;align-items:center;
 }
+
 .hero-inner{
  max-width:1080px;margin:0 auto;width:100%;
  position:relative;z-index:2;
@@ -244,8 +251,8 @@ nav svg, .mobile-menu svg, footer svg {
 /* SERVICES & TARIFS */
 .service-grid, .why-grid, .garanties-grid, .testi-grid, .blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:28px;}
 .service-card, .why-card, .garantie-card, .blog-card, .mention-card{background:var(--white);border:1px solid var(--gray-2);border-radius:var(--r-md);padding:22px;}
-.s-body h3, .why-card h3, .garantie-body h3, .blog-body h3, .zone-card h3{color:#3A7D44 !important;font-size:15.5px;font-weight:700;margin-bottom:7px;}
-.s-tag{display:inline-block;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;background:var(--green-pale);color:#3A7D44;margin-bottom:6px;}
+.s-body h3, .why-card h3, .garantie-body h3, .blog-body h3, .zone-card h3{color:#235E32 !important;font-size:15.5px;font-weight:700;margin-bottom:7px;}
+.s-tag{display:inline-block;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;background:var(--green-pale);color:#235E32;margin-bottom:6px;}
 .s-tag.urgent{background:#FEF0EE;color:var(--red);}
 .s-price{font-weight:800;font-size:16px;color:var(--forest);margin-top:8px;}
 .pricing-container{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:32px;}
@@ -328,8 +335,11 @@ BOUTONS FLOTTANTS & BARRE MOBILE FIXE
 .float-cta{position:fixed;bottom:22px;right:18px;display:flex;flex-direction:column;gap:9px;z-index:400;}
 .float-btn{display:flex;align-items:center;gap:8px;padding:11px 17px;border-radius:28px;font-size:14px;font-weight:700;box-shadow:0 4px 18px rgba(0,0,0,.28);transition:transform .18s;}
 .float-btn:hover{transform:translateY(-2px);}
-.float-wa{background:#25D366;color:#fff;}
+.float-wa{background:#25D366;color:#0F291E;font-weight:800;}
+
+
 .float-phone{background:var(--red);color:#fff;}
+
 .mobile-sticky-cta{
 display:none;position:fixed;bottom:0;left:0;right:0;z-index:500;
 background:#1A211B;border-top:1px solid rgba(255,255,255,.15);
@@ -341,7 +351,8 @@ padding:8px 10px 12px;box-shadow:0 -4px 20px rgba(0,0,0,.3);
 .msc-btn-num{font-size:11.5px;font-weight:800;}
 .msc-btn-label{font-size:9.5px;font-weight:600;opacity:.85;}
 .msc-call{background:var(--red);}
-.msc-wa{background:#25D366;}
+.msc-wa{background:#25D366;color:#0F291E;}
+
 .msc-devis{background:var(--gold);color:#1A211B;}
 @media(max-width:600px){
 .float-cta{display:none;}
