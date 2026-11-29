@@ -477,3 +477,9 @@ span[style*="#25D366"] {
   color: #FFFFFF !important;
   font-weight: 600 !important;
 }
+/* Stabiliser la hauteur sur PC pour éliminer le CLS (0.152 -> 0) */
+@media (min-width: 900px) {
+  .hero-content {
+    min-height: 540px;
+  }
+}
