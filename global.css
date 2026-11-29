@@ -489,17 +489,9 @@ body, p, h1, h2, h3 {
   font-family: 'Montserrat', 'Montserrat Fallback', sans-serif !important;
 }
 
-
-/* Dégager la colonne de droite des boutons flottants sur PC/tablette */
-@media (min-width: 700px) {
-  .hero-inner {
-    padding-right: 175px !important;
-  }
-  .float-btns {
-    bottom: 14px !important;
-    right: 14px !important;
-    transform: scale(0.92);
-    transform-origin: bottom right;
-  }
+/* Empêcher les boutons flottants de toucher la colonne sur écran moyen */
+@media (max-width: 1100px) and (min-width: 700px) {
+  .float-btns { display: none !important; }
 }
+
 
