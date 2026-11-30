@@ -221,7 +221,8 @@ nav svg, .mobile-menu svg, footer svg {
 .certi-text-main{font-size:12px;font-weight:800;color:var(--blue-cert);display:block;}
 .certi-text-sub{font-size:9.5px;color:#444;display:block;margin-top:1px;}
 
-.hero-stats-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-md);padding:24px 20px;display:flex;flex-direction:column;}
+.hero-stats-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-md);padding:24px 20px;display:flex;flex-direction:column;
+min-height: 360px;}
 .hero-stat{padding:14px 0;text-align:center;border-bottom:1px solid rgba(255,255,255,.08);}
 .hero-stat:last-of-type{border-bottom:none;}
 .hero-stat-val{font-weight:800;font-size:30px;color:var(--gold-bright);line-height:1;}
