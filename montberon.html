@@ -23,6 +23,7 @@
   "address": {"@type": "PostalAddress", "addressLocality": "Montberon", "postalCode": "31140", "addressCountry": "FR"}
 }
 </script>
+<link rel="preload" href="global.css" as="style"><link rel="stylesheet" href="global.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Segoe UI',Arial,sans-serif;background:#F6FAF6;color:#1A4324;line-height:1.7}
@@ -65,10 +66,53 @@ footer a{color:rgba(255,255,255,.8);margin:0 8px}
 </head>
 <body>
 
-<nav>
-  <a class="nav-brand" href="/">🛡️ Dû Ô Nuisibles</a>
-  <a class="nav-tel" href="tel:0756886887">📞 07 56 88 68 87</a>
+<nav id="main-nav">
+  <a class="nav-brand" href="/">
+    <img src="logo_duonuisibles_jaune.webp" alt="Logo Dû Ô Nuisibles" width="44" height="44" loading="eager">
+    <span class="nav-brand-name">Dû Ô Nuisibles</span>
+  </a>
+
+  <div class="nav-links desktop">
+    <a href="/prix-deratisation-toulouse" class="nav-link">Dératisation</a>
+    <a href="/frelons" class="nav-link">Frelons & Guêpes</a>
+    <a href="/prix-desinsectisation-toulouse" class="nav-link">Cafards & Insectes</a>
+    <a href="/prix-punaises-de-lit-toulouse" class="nav-link">Punaises de lit</a>
+    <a href="/prevention-et-solutions" class="nav-link">Guides & Tarifs</a>
+    <a href="/deratisation-commerces-restaurants-toulouse" class="nav-link">Pros & HACCP</a>
+    <a href="https://g.page/r/CUmokL2Q5sG4EAE" class="nav-link">Avis</a>
+    <a href=" https://www.instagram.com/duonuisibles" target="_blank" rel="noopener noreferrer" class="ig-nav-btn" aria-label="Instagram Dû Ô Nuisibles">
+      <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=61576493986465" target="_blank" rel="noopener noreferrer" class="fb-nav-btn" aria-label="Facebook Dû Ô Nuisibles">
+      <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="tel:0756886887" class="nav-emergency">📞 07 56 886 887</a>
+  </div>
+  <button class="nav-mobile-toggle" onclick="toggleMobileMenu()" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
 </nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="/" class="nav-link" onclick="closeMobileMenu()">Accueil</a>
+  <a href="/prix-deratisation-toulouse" class="nav-link" onclick="closeMobileMenu()">🐀 Dératisation (Rats & Souris)</a>
+  <a href="/frelons" class="nav-link" onclick="closeMobileMenu()">🐝 Frelons & Guêpes</a>
+  <a href="/prix-desinsectisation-toulouse" class="nav-link" onclick="closeMobileMenu()">🪲 Cafards, Fourmis & Insectes</a>
+  <a href="/prix-punaises-de-lit-toulouse" class="nav-link" onclick="closeMobileMenu()">🛏 Punaises de lit</a>
+  <a href="/prevention-et-solutions" class="nav-link" onclick="closeMobileMenu()">📚 Guides, Tarifs & Prévention</a>
+  <a href="/deratisation-commerces-restaurants-toulouse" class="nav-link" onclick="closeMobileMenu()">🏢 Professionnels & HACCP</a>
+  <a href="/#avis" class="nav-link" onclick="closeMobileMenu()">⭐ Avis clients</a>
+  <a href="/plan-du-site" class="nav-link" onclick="closeMobileMenu()">📍 Toutes nos communes (31)</a>
+  <a href=" https://www.instagram.com/duonuisibles" target="_blank" rel="noopener" class="ig-nav-btn" style="margin:10px 0;justify-content:center;" onclick="closeMobileMenu()">
+    <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg>
+    Instagram — @duonuisibles
+  </a>
+  <a href="https://www.facebook.com/profile.php?id=61576493986465" target="_blank" rel="noopener" class="fb-nav-btn" style="margin:0 0 10px;justify-content:center;" onclick="closeMobileMenu()">
+    <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    Facebook — Dû Ô Nuisibles
+  </a>
+  <a href="tel:0756886887" class="nav-emergency" onclick="closeMobileMenu()">📞 Appel urgent — 07 56 886 887</a>
+</div>
+
+
 
 <div class="trust-bar">
   <span class="trust-item">✓ Agréé CertiBiocide N°119453</span>

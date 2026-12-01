@@ -515,4 +515,43 @@ body, p, h1, h2, h3 {
 .tarifs[style*="background:#F"] .tarif-note strong {
   color: #14361D !important;
 }
+/* Sécurité contraste sur toutes les pages */
+body {
+  color: #1a4324;
+  background-color: #f6faf6;
+}
+
+footer,
+.footer {
+  background-color: #235e32 !important;
+  color: #ffffff !important;
+}
+
+footer h3,
+footer h4,
+footer em,
+.footer h3,
+.footer h4,
+.footer em {
+  color: #e8c547 !important;
+  font-style: normal;
+}
+
+footer p,
+footer li,
+footer span,
+footer a,
+footer div,
+.footer p,
+.footer li,
+.footer span,
+.footer a,
+.footer div {
+  color: #f4f7f5 !important;
+}
+
+footer a:hover,
+.footer a:hover {
+  color: #e8c547 !important;
+}
 
