@@ -1085,7 +1085,7 @@ body, p, h1, h2, h3 {
   document.getElementById('gPrev').addEventListener('click',function(){goTo(current<=0?maxIdx():current-1);});
   window.addEventListener('resize',function(){buildDots();goTo(0);});
   buildDots();
-  goTo(0);
+  track.style.transform='translateX(0px)';
 })();
 </script>
 
