@@ -559,4 +559,22 @@ footer a:hover,
 .page-hero {
   padding-top: 135px !important; /* passe au-dessus du style interne sur ordinateur et mobile */
 }
+footer, footer *, .footer, .footer * {
+  color: #ffffff !important;
+}
+footer h4, .footer h4 {
+  color: #e8c547 !important;
+}
+footer, .footer {
+  color: #ffffff !important;
+}
+footer p, footer li, footer a, footer span, footer div,
+.footer p, .footer li, .footer a, .footer span, .footer div {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+footer h4, .footer h4 {
+  color: #e8c547 !important;
+}
 
