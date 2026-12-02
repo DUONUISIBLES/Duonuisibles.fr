@@ -555,3 +555,8 @@ footer a:hover,
   color: #e8c547 !important;
 }
 
+
+.page-hero {
+  padding-top: 100px; /* décale le début du texte sous la barre de navigation */
+}
+
