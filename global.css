@@ -316,22 +316,49 @@ min-height: 360px;}
 /* ═══════════════════════════════════
 FOOTER UNIVERSEL
 ═══════════════════════════════════ */
-footer{background:var(--green-xpale);border-top:2px solid var(--green-pale);padding:48px 32px 0;}
-.footer-grid{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;}
-@media(max-width:760px){.footer-grid{grid-template-columns:1fr 1fr;}}
-@media(max-width:480px){.footer-grid{grid-template-columns:1fr;}}
-.f-logo{font-weight:800;font-size:20px;color:#1A4324;margin-bottom:10px;}
-.f-logo em{color:var(--forest);font-style:normal;}
-.footer-brand p{font-size:13px;color:#1A4324;line-height:1.7;margin-bottom:10px;}
-footer h4{font-size:11.5px;font-weight:800;color:#1A4324;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px;}
-footer ul{display:flex;flex-direction:column;gap:8px;}
-footer li a{font-size:13px;color:var(--forest);transition:color .18s;}
-footer li a:hover{text-decoration:underline;}
-.footer-bottom{
-max-width:1080px;margin:32px auto 0;border-top:1px solid var(--gray-2);
-padding:16px 0 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;
+/* Pied de page vert forêt avec texte blanc et titres dorés */
+footer,
+.footer {
+  background-color: #235e32 !important;
+  color: #ffffff !important;
 }
-.footer-bottom p,.footer-bottom a{font-size:12px;color:var(--text-mid);}
+
+footer h3,
+footer h4,
+footer .f-logo,
+footer .f-logo em,
+.footer h3,
+.footer h4 {
+  color: #e8c547 !important;
+  font-style: normal;
+}
+
+footer p,
+footer li,
+footer span,
+footer a,
+footer li a,
+footer div,
+.footer-brand p,
+.footer-bottom p,
+.footer-bottom a,
+.footer p,
+.footer li,
+.footer span,
+.footer a,
+.footer div {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+footer a:hover,
+footer li a:hover,
+.footer a:hover {
+  color: #e8c547 !important;
+  text-decoration: underline;
+}
+
 /* ═══════════════════════════════════
 BOUTONS FLOTTANTS & BARRE MOBILE FIXE
 ═══════════════════════════════════ */
