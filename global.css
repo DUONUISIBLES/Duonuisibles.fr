@@ -557,6 +557,6 @@ footer a:hover,
 
 
 .page-hero {
-  padding-top: 100px; /* décale le début du texte sous la barre de navigation */
+  padding-top: 135px !important; /* passe au-dessus du style interne sur ordinateur et mobile */
 }
 
