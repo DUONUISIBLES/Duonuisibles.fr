@@ -244,6 +244,7 @@ footer a{color:rgba(255,255,255,.8);margin:0 8px}
     </div>
   </div>
 </section>
+
 <footer>
   <div class="footer-grid">
     <div class="footer-brand">
@@ -347,6 +348,13 @@ function toggleFaq(el) {
   document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
   if (!wasOpen) item.classList.add('open');
 }
+</script>
+<script>
+  document.querySelectorAll('.faq-q').forEach(question => {
+    question.addEventListener('click', () => {
+      question.parentElement.classList.toggle('open');
+    });
+  });
 </script>
 </body>
 </html>
