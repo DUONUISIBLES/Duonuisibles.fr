@@ -735,5 +735,17 @@ function closeMobileMenu() {
   if (btn) btn.setAttribute('aria-expanded', 'false');
 }
 </script>
+<script>
+function toggleFaq(btn) {
+  var item = btn.closest('.faq-item');
+  if (item) {
+    var isOpen = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  } else if (btn.nextElementSibling) {
+    var ans = btn.nextElementSibling;
+    ans.style.display = (ans.style.display === 'block') ? 'none' : 'block';
+  }
+}
+</script>
 </body>
 </html>
