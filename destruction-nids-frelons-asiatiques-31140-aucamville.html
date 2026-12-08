@@ -1170,6 +1170,7 @@ function closeMobileMenu() {
   if (menu) menu.classList.remove('open');
   if (btn) btn.setAttribute('aria-expanded', 'false');
 }
+<script>
 function toggleFaq(el) {
   const item = el.closest('.faq-item');
   if (!item) return;
@@ -1178,11 +1179,6 @@ function toggleFaq(el) {
   if (!wasOpen) item.classList.add('open');
 }
 </script>
-</body>
-</html>
-
- 
-
 <!-- ════════════════════════ STICKY MOBILE CTA ════════════════════════ -->
 <div class="mobile-sticky-cta" role="complementary" aria-label="Nous contacter">
   <div class="mobile-sticky-cta-inner">
